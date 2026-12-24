@@ -1,0 +1,20 @@
+{
+  "name": "odin_prompt_toolkit_native",
+  "package": "0din-prompt-toolkit-native",
+  "version": "1.0.0",
+  "title": "مكتبة odin_prompt_toolkit_native للغة APL",
+  "description": "مكتبة odin_prompt_toolkit_native للغة APL. كلمات عربية للغة APL تلف حزمة odin_prompt_toolkit_native.",
+  "entry": "odin_prompt_toolkit_native_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "0din-prompt-toolkit-native"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "odin_prompt_toolkit_native"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-odin_prompt_toolkit_native"
+}
