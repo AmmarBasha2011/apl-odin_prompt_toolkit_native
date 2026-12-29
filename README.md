@@ -1,3 +1,5 @@
+Last updated: 2026-12-24
+
 # مكتبة odin_prompt_toolkit_native للغة APL
 
 مكتبة odin_prompt_toolkit_native للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `odin_prompt_toolkit_native`.
